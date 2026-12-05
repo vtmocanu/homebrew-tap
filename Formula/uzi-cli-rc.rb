@@ -38,8 +38,8 @@ class UziCliRc < Formula
   homepage "https://github.com/vtmocanu/uzi"
   # Placeholders. task brew-rc:formula substitutes both for the tag's auto-generated source
   # tarball (https://github.com/vtmocanu/uzi/archive/refs/tags/<tag>.tar.gz) + its sha256.
-  url "https://github.com/vtmocanu/uzi/archive/refs/tags/v0.87.0-rc.34.tar.gz"
-  sha256 "c2999599685a51289ae6d7565c0e0348820180ca72bbdc2471b19d403918dc44"
+  url "https://github.com/vtmocanu/uzi/archive/refs/tags/v0.87.0-rc.35.tar.gz"
+  sha256 "fa8495554b05fa960d01446a31cdca54ac12f7bc73f899d27f6894a1f01332dd"
   license "MIT"
 
   depends_on "go" => :build

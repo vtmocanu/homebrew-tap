@@ -7,8 +7,8 @@
 class CcStatusline < Formula
   desc "Two-line ANSI statusline for Claude Code"
   homepage "https://github.com/vtmocanu/cc-statusline"
-  url "https://github.com/vtmocanu/cc-statusline/archive/refs/tags/v3.12.0.tar.gz"
-  sha256 "35ff3a1df07bed1e1ddaf05a0b296b68588d118cf608fd8669f8c9958036df98"
+  url "https://github.com/vtmocanu/cc-statusline/archive/refs/tags/v3.13.0.tar.gz"
+  sha256 "0d6dad897f273516f89a8bc5f6952fc623ed966fd4ef2457ba721f8f17a82014"
   license "MIT"
 
   # timeout (statusline.sh stdin read and kubectl guard) is GNU coreutils and
